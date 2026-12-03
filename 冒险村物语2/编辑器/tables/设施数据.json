@@ -1,0 +1,35 @@
+﻿{
+  "_说明": {
+    "游戏": "冒险村物语2 / 冒険ダンジョン村2",
+    "来源": "DungeonVillage2 IL2CPP metadata v29 静态恢复",
+    "指针链": "AppData TypeInfo → 静态字段区 → instance_ → 字段 0x15C",
+    "GameAssembly_SHA256": "61E8C8222492FCAE59B6CECADE669CB6693FA18D189E210DC100A56F309BED3A"
+  },
+  "process": "KairoGames.exe",
+  "module": "GameAssembly.dll",
+  "pointer_chain": [
+    "0x121A340",
+    "0x5C",
+    "0x0",
+    "0x15C"
+  ],
+  "mode": "array",
+  "fields_file": "TenantData.json",
+  "category": {
+    "field": "role_",
+    "names": {
+      "0": "物件",
+      "1": "一般设施",
+      "2": "旅馆",
+      "3": "回家",
+      "4": "城外",
+      "5": "迷宫",
+      "6": "机关",
+      "7": "道具收集场",
+      "8": "堡垒",
+      "9": "自家",
+      "10": "居民"
+    }
+  },
+  "id_field": "name_"
+}

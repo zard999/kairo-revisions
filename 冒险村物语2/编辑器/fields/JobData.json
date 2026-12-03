@@ -1,0 +1,493 @@
+﻿{
+  "fields": [
+    {
+      "offset": "0x08",
+      "type": "int",
+      "name": "id_",
+      "display": "ID",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x0C",
+      "type": "int",
+      "name": "flag_",
+      "display": "标志位",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [
+        "初始化",
+        "魔法系",
+        "冒险系",
+        "商人",
+        "厨师",
+        "战士",
+        "弓手",
+        "魔法师",
+        "国王"
+      ],
+      "key_labels": {},
+      "bit_edit": true
+    },
+    {
+      "offset": "0x10",
+      "type": "int",
+      "name": "state_",
+      "display": "状态",
+      "hidden": false,
+      "function": null,
+      "enum": {
+        "0": "未发现",
+        "1": "已发现"
+      },
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x14",
+      "type": "int",
+      "name": "stateCnt_",
+      "display": "状态计数",
+      "hidden": true,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x18",
+      "type": "bool",
+      "name": "new_",
+      "display": "新发现",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x1C",
+      "type": "string",
+      "name": "tag_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x20",
+      "type": "string",
+      "name": "name_",
+      "display": "职业名",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x24",
+      "type": "int",
+      "name": "xlsEva_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x28",
+      "type": "int",
+      "name": "xls_appearImage_value_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x2C",
+      "type": "int",
+      "name": "xls_appearImage_worldMap_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x30",
+      "type": "int[]",
+      "name": "needJobDatas_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x34",
+      "type": "int",
+      "name": "older_",
+      "display": "排序",
+      "hidden": true,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x38",
+      "type": "int",
+      "name": "spProcType_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x3C",
+      "type": "int[]",
+      "name": "imgId_",
+      "display": "图像ID",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [
+        "男",
+        "女"
+      ],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x40",
+      "type": "int[]",
+      "name": "jobFaceImgId_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x44",
+      "type": "int",
+      "name": "genderType_",
+      "display": "性别限制",
+      "hidden": false,
+      "function": null,
+      "enum": {
+        "-1": "不限",
+        "0": "男",
+        "1": "女"
+      },
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x48",
+      "type": "int",
+      "name": "battleType_",
+      "display": "战斗类型",
+      "hidden": false,
+      "function": null,
+      "enum": {
+        "0": "剑士",
+        "1": "魔法师",
+        "2": "武僧",
+        "3": "弓手",
+        "4": "国王"
+      },
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x4C",
+      "type": "int",
+      "name": "presentType_",
+      "display": "赠礼适性",
+      "hidden": false,
+      "function": null,
+      "enum": {
+        "0": "战士系",
+        "1": "魔法系",
+        "2": "弓系",
+        "3": "商人艺人系",
+        "4": "王族系",
+        "5": "通用"
+      },
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x50",
+      "type": "int",
+      "name": "jobBonusType_",
+      "display": "职业加成类型",
+      "hidden": false,
+      "function": null,
+      "enum": {
+        "0": "商人",
+        "1": "厨师",
+        "2": "战士",
+        "3": "弓手",
+        "4": "魔法师",
+        "5": "国王",
+        "6": "小丑",
+        "7": "其他(泛用)",
+        "8": "农民",
+        "9": "木匠"
+      },
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x54",
+      "type": "int[]",
+      "name": "xls_paramRate_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x58",
+      "type": "int[]",
+      "name": "xls_paramMax_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x5C",
+      "type": "int[]",
+      "name": "xls_jobRate_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x60",
+      "type": "int[]",
+      "name": "salary_",
+      "display": "工资",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [
+        "下限",
+        "上限"
+      ],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x64",
+      "type": "int[]",
+      "name": "tenantUseDifficult_",
+      "display": "设施使用难度",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [
+        "下限",
+        "上限"
+      ],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x68",
+      "type": "int",
+      "name": "jobChangeCost_",
+      "display": "转职费用",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x6C",
+      "type": "int",
+      "name": "jobChangeCost_diamondPoint_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x70",
+      "type": "int",
+      "name": "jobChangeMedalNum_",
+      "display": "转职勋章数",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x74",
+      "type": "int[]",
+      "name": "presentItemType_",
+      "display": "上架商品配置",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x78",
+      "type": "int",
+      "name": "masterBonusType_",
+      "display": "大师加成类型",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x7C",
+      "type": "int",
+      "name": "masterBonusValue_",
+      "display": "大师加成值",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x80",
+      "type": "int",
+      "name": "lvUpDifficult_",
+      "display": "升级难度",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x84",
+      "type": "int",
+      "name": "lvUpBPRoot_",
+      "display": "主成长能力",
+      "hidden": false,
+      "function": null,
+      "enum": {
+        "0": "体力",
+        "1": "力量",
+        "2": "灵巧",
+        "3": "耐力",
+        "4": "魔力",
+        "5": "幸运"
+      },
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x88",
+      "type": "int",
+      "name": "jobSkillDataId_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x8C",
+      "type": "int[]",
+      "name": "xls_magicDatas_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x90",
+      "type": "int[]",
+      "name": "surportItemDatas_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x94",
+      "type": "int",
+      "name": "initEquipWeaponType_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x98",
+      "type": "int[][]",
+      "name": "attributeParam_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x9C",
+      "type": "Vector<CharacterData>",
+      "name": "work_charaDataList",
+      "display": "",
+      "hidden": true,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0xA0",
+      "type": "int",
+      "name": "value1_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0xA4",
+      "type": "int",
+      "name": "value2_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0xA8",
+      "type": "int[]",
+      "name": "imgInfo_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    }
+  ]
+}
