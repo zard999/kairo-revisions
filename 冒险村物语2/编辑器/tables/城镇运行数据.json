@@ -1,0 +1,17 @@
+﻿{
+  "_说明": {
+    "游戏": "冒险村物语2 / 冒険ダンジョン村2",
+    "来源": "DungeonVillage2 IL2CPP metadata v29 静态恢复",
+    "指针链": "UserData TypeInfo → 静态字段区 → instance",
+    "GameAssembly_SHA256": "61E8C8222492FCAE59B6CECADE669CB6693FA18D189E210DC100A56F309BED3A"
+  },
+  "process": "KairoGames.exe",
+  "module": "GameAssembly.dll",
+  "pointer_chain": [
+    "0x120F0E0",
+    "0x5C",
+    "0x4"
+  ],
+  "mode": "single",
+  "fields_file": "UserData.json"
+}

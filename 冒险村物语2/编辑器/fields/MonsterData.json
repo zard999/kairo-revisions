@@ -1,0 +1,603 @@
+﻿{
+  "fields": [
+    {
+      "offset": "0x08",
+      "type": "int",
+      "name": "id_",
+      "display": "ID",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x0C",
+      "type": "int",
+      "name": "flag_",
+      "display": "标志位",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [
+        "初始化",
+        "土气",
+        "BOSS"
+      ],
+      "key_labels": {},
+      "bit_edit": true
+    },
+    {
+      "offset": "0x10",
+      "type": "int",
+      "name": "state_",
+      "display": "状态",
+      "hidden": false,
+      "function": null,
+      "enum": {
+        "0": "未发现",
+        "1": "已发现"
+      },
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x14",
+      "type": "int",
+      "name": "stateCnt_",
+      "display": "状态计数",
+      "hidden": true,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x18",
+      "type": "bool",
+      "name": "new_",
+      "display": "新发现",
+      "hidden": true,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x1C",
+      "type": "string",
+      "name": "tag_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x20",
+      "type": "string",
+      "name": "xls_name_",
+      "display": "名称",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x24",
+      "type": "string",
+      "name": "xls_friendMonsterShotName_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x28",
+      "type": "int",
+      "name": "xlsEva_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x2C",
+      "type": "int",
+      "name": "monsterRank_",
+      "display": "怪物等级",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x30",
+      "type": "int",
+      "name": "img_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x34",
+      "type": "int",
+      "name": "size_",
+      "display": "体型",
+      "hidden": false,
+      "function": null,
+      "enum": {
+        "0": "S",
+        "1": "M",
+        "2": "L",
+        "3": "LL"
+      },
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x38",
+      "type": "int",
+      "name": "auraSize_",
+      "display": "光环体型",
+      "hidden": false,
+      "function": null,
+      "enum": {
+        "0": "S",
+        "1": "M",
+        "2": "L",
+        "3": "LL"
+      },
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x3C",
+      "type": "int",
+      "name": "shadowFrame_",
+      "display": "阴影帧",
+      "hidden": true,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x40",
+      "type": "int",
+      "name": "faceIconSeb_",
+      "display": "头像图标",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x44",
+      "type": "int",
+      "name": "spProcType_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x48",
+      "type": "int",
+      "name": "appearMapFlag_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x4C",
+      "type": "int[]",
+      "name": "xls_paramRate_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x50",
+      "type": "int[]",
+      "name": "xls_bonusMulti_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x54",
+      "type": "int",
+      "name": "xls_hp_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x58",
+      "type": "int",
+      "name": "xls_charge_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x5C",
+      "type": "int",
+      "name": "xls_deffence_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x60",
+      "type": "int",
+      "name": "xls_monsterExp_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x64",
+      "type": "int",
+      "name": "townPoint_",
+      "display": "城镇点数",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x68",
+      "type": "int[]",
+      "name": "xls_questBossParam_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x6C",
+      "type": "int",
+      "name": "xls_bossQuestExp_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x70",
+      "type": "int",
+      "name": "questWorldMapDataId_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x74",
+      "type": "int",
+      "name": "questWorldMapIndex_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x78",
+      "type": "int",
+      "name": "xls_dungeonHp_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x7C",
+      "type": "int",
+      "name": "dropMoney_",
+      "display": "掉落金钱",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x80",
+      "type": "int[][][]",
+      "name": "rideOffset_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x84",
+      "type": "int",
+      "name": "rideAddDepthFront_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x88",
+      "type": "int",
+      "name": "fukidashiAy_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x8C",
+      "type": "string",
+      "name": "explain_",
+      "display": "图鉴说明",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x90",
+      "type": "int[][]",
+      "name": "execsScript_",
+      "display": "执行脚本",
+      "hidden": true,
+      "ui": [
+        {
+          "at": [
+            "*",
+            0
+          ],
+          "enum": {
+            "0": "加钱",
+            "1": "调事件",
+            "2": "对话",
+            "3": "角色对话",
+            "4": "新闻",
+            "5": "事件消息",
+            "6": "延时",
+            "7": "停顿",
+            "8": "置位标志",
+            "9": "清位标志",
+            "10": "迷宫选择",
+            "11": "BOSS出现",
+            "12": "主角登场",
+            "13": "首战演出",
+            "14": "首迷宫",
+            "15": "勋章仪式",
+            "16": "城镇升级",
+            "17": "活动通用",
+            "18": "全员满意",
+            "19": "广告",
+            "20": "获得设施",
+            "21": "角色登场",
+            "22": "结算人气",
+            "23": "增加人气",
+            "24": "谢礼-设施",
+            "25": "谢礼-武器",
+            "26": "谢礼-防具",
+            "27": "谢礼-饰品",
+            "28": "谢礼-道具",
+            "29": "勋章+1",
+            "30": "奖励-移设",
+            "31": "奖励-职业",
+            "32": "奖励-勋章",
+            "33": "奖励-活动",
+            "34": "奖励-设施",
+            "35": "解锁城镇点",
+            "36": "商店开店",
+            "37": "收税",
+            "38": "奖励-金钱",
+            "39": "奖励-人气",
+            "40": "设施强化"
+          }
+        }
+      ],
+      "function": null,
+      "index_labels": [
+        "第1条",
+        "第2条",
+        "第3条",
+        "第4条",
+        "第5条",
+        "第6条"
+      ],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x94",
+      "type": "int[][]",
+      "name": "attributeParam_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x98",
+      "type": "int[]",
+      "name": "presentItemType_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x9C",
+      "type": "int",
+      "name": "beFriendRate_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0xA0",
+      "type": "int[][]",
+      "name": "monsterSkillParam_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0xA4",
+      "type": "int",
+      "name": "skillDeffenceFlag_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0xA8",
+      "type": "int",
+      "name": "talkWindowAy_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0xAC",
+      "type": "int",
+      "name": "talkWindowAy_down_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0xB0",
+      "type": "int[]",
+      "name": "paramI_",
+      "display": "运行参数",
+      "hidden": false,
+      "index_labels": [
+        "OBJID",
+        "DATAID",
+        "APPEARTYPE",
+        "APPEARTYPECNT",
+        "DIENUM_MONTH",
+        "DIENUM_TOTAL",
+        "DIENUM_TOTAL_REVENGE",
+        "CHARA_NOCKOUTNUM",
+        "IS_APPEAR",
+        "PARAM_HP",
+        "PARAM_CHARGE",
+        "PARAM_DEFFENCE",
+        "PARAM_MAGIC",
+        "PARAM_LV",
+        "PARAM_EXP",
+        "ADDPARAM_HP",
+        "ADDPARAM_CHARGE",
+        "ADDPARAM_DEFFENCE",
+        "ADDPARAM_MAGIC",
+        "IS_FRIENDMONSTER",
+        "GAMEFLAG",
+        "BREEDCHARA_ID_SAVE",
+        "BREEDCHARA_ID_GAME",
+        "SATISFYPOINT",
+        "SATISFYPOINT_RECORD",
+        "STOCKEXP",
+        "STOCKEXPCNT",
+        "ASEVENT_OLDPARAM",
+        "REVENGE_LVUPNUM"
+      ],
+      "function": null
+    },
+    {
+      "offset": "0xB4",
+      "type": "string",
+      "name": "friendMonsterName_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0xB8",
+      "type": "int[]",
+      "name": "itemCombiFlagAry_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0xBC",
+      "type": "int[]",
+      "name": "worldDieNum_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0xC0",
+      "type": "int[]",
+      "name": "worldCharaNockOutNum_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0xC4",
+      "type": "int",
+      "name": "value1_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0xC8",
+      "type": "int[]",
+      "name": "workAry_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0xCC",
+      "type": "int[][]",
+      "name": "jobAddEParam",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+﻿{
+  "fields": [
+    {
+      "offset": "0x08",
+      "type": "int",
+      "name": "id_",
+      "display": "ID",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x0C",
+      "type": "int",
+      "name": "flag_",
+      "display": "标志位",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [
+        "初始化",
+        "已获得配方"
+      ],
+      "key_labels": {},
+      "bit_edit": true
+    },
+    {
+      "offset": "0x10",
+      "type": "int",
+      "name": "state_",
+      "display": "状态",
+      "hidden": false,
+      "function": null,
+      "enum": {
+        "0": "未发现",
+        "1": "已发现"
+      },
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x14",
+      "type": "int",
+      "name": "stateCnt_",
+      "display": "状态计数",
+      "hidden": true,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x18",
+      "type": "bool",
+      "name": "new_",
+      "display": "新发现",
+      "hidden": true,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x1C",
+      "type": "string",
+      "name": "name_",
+      "display": "名称",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x20",
+      "type": "int",
+      "name": "procType_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x24",
+      "type": "int",
+      "name": "objType_",
+      "display": "产出类型",
+      "hidden": false,
+      "function": null,
+      "enum": {
+        "0": "道具",
+        "1": "武器",
+        "2": "防具",
+        "3": "饰品",
+        "4": "设施"
+      },
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x28",
+      "type": "int",
+      "name": "objDataId_",
+      "display": "产出对象ID",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x2C",
+      "type": "int",
+      "name": "xlsEva_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x30",
+      "type": "int",
+      "name": "mpotKnowLedge_",
+      "display": "所需知识点数",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x34",
+      "type": "int",
+      "name": "findWorldMapDataId_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x38",
+      "type": "int[]",
+      "name": "xls_paramRate_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x3C",
+      "type": "int[]",
+      "name": "xls_paramMulti_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x40",
+      "type": "int[]",
+      "name": "mpotParam_",
+      "display": "配方所需魔力",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [
+        "火",
+        "冰",
+        "雷",
+        "回复"
+      ],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x44",
+      "type": "int",
+      "name": "value1_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    }
+  ]
+}

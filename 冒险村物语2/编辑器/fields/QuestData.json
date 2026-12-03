@@ -1,0 +1,393 @@
+﻿{
+  "fields": [
+    {
+      "offset": "0x08",
+      "type": "int",
+      "name": "id_",
+      "display": "ID",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x0C",
+      "type": "int",
+      "name": "flag_",
+      "display": "标志位",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [
+        "初始化",
+        "BOSS任务",
+        "大量怪物",
+        "稀有迷宫"
+      ],
+      "key_labels": {},
+      "bit_edit": true
+    },
+    {
+      "offset": "0x10",
+      "type": "int",
+      "name": "state_",
+      "display": "状态",
+      "hidden": false,
+      "function": null,
+      "enum": {
+        "0": "未发现",
+        "1": "已发现"
+      },
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x14",
+      "type": "int",
+      "name": "stateCnt_",
+      "display": "状态计数",
+      "hidden": true,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x18",
+      "type": "bool",
+      "name": "new_",
+      "display": "新发现",
+      "hidden": true,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x1C",
+      "type": "string",
+      "name": "name_",
+      "display": "任务名",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x20",
+      "type": "string",
+      "name": "nameDiscover_",
+      "display": "发现后名称",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x24",
+      "type": "int",
+      "name": "spProcType_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x28",
+      "type": "int",
+      "name": "type_",
+      "display": "类型",
+      "hidden": false,
+      "function": null,
+      "enum": {
+        "0": "迷宫探索",
+        "1": "怪物讨伐"
+      },
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x2C",
+      "type": "int",
+      "name": "dungeonSearchBack_",
+      "display": "迷宫背景",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x30",
+      "type": "int",
+      "name": "appearQuestRank_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x34",
+      "type": "int",
+      "name": "xls_cost_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x38",
+      "type": "int[]",
+      "name": "dungeon_tenantData_",
+      "display": "迷宫设施ID列表",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x3C",
+      "type": "int[]",
+      "name": "dungeon_treasureNum_",
+      "display": "宝箱等级范围",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [
+        "下限",
+        "上限"
+      ],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x40",
+      "type": "int[]",
+      "name": "xls_monster_zakoData_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x44",
+      "type": "int",
+      "name": "xls_monster_bossData_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x48",
+      "type": "int",
+      "name": "xls_monster_num_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x4C",
+      "type": "int",
+      "name": "xls_monster_sameTimeAdd_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x50",
+      "type": "int[]",
+      "name": "dieEventParam_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x54",
+      "type": "int[][]",
+      "name": "execsScript_",
+      "display": "执行脚本",
+      "hidden": false,
+      "ui": [
+        {
+          "at": [
+            "*",
+            0
+          ],
+          "enum": {
+            "0": "加钱",
+            "1": "调事件",
+            "2": "对话",
+            "3": "角色对话",
+            "4": "新闻",
+            "5": "事件消息",
+            "6": "延时",
+            "7": "停顿",
+            "8": "置位标志",
+            "9": "清位标志",
+            "10": "迷宫选择",
+            "11": "BOSS出现",
+            "12": "主角登场",
+            "13": "首战演出",
+            "14": "首迷宫",
+            "15": "勋章仪式",
+            "16": "城镇升级",
+            "17": "活动通用",
+            "18": "全员满意",
+            "19": "广告",
+            "20": "获得设施",
+            "21": "角色登场",
+            "22": "结算人气",
+            "23": "增加人气",
+            "24": "谢礼-设施",
+            "25": "谢礼-武器",
+            "26": "谢礼-防具",
+            "27": "谢礼-饰品",
+            "28": "谢礼-道具",
+            "29": "勋章+1",
+            "30": "奖励-移设",
+            "31": "奖励-职业",
+            "32": "奖励-勋章",
+            "33": "奖励-活动",
+            "34": "奖励-设施",
+            "35": "解锁城镇点",
+            "36": "商店开店",
+            "37": "收税",
+            "38": "奖励-金钱",
+            "39": "奖励-人气",
+            "40": "设施强化"
+          }
+        }
+      ],
+      "function": null,
+      "index_labels": [
+        "第1条",
+        "第2条",
+        "第3条",
+        "第4条",
+        "第5条",
+        "第6条"
+      ],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x58",
+      "type": "int[][]",
+      "name": "execsScript_bossQuest_appear_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x5C",
+      "type": "int[][]",
+      "name": "execsScript_bossQuest_win_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x60",
+      "type": "int[][]",
+      "name": "execsScript_bossQuest_appear2_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x64",
+      "type": "int[][]",
+      "name": "execsScript_bossQuest_win2_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x68",
+      "type": "int",
+      "name": "upTownPopular_",
+      "display": "提升人气",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x6C",
+      "type": "int",
+      "name": "appearMapFlag_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x70",
+      "type": "int[][]",
+      "name": "attributeParam_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    },
+    {
+      "offset": "0x74",
+      "type": "int[]",
+      "name": "paramI_",
+      "display": "运行参数",
+      "hidden": false,
+      "index_labels": [
+        "CLEARNUM",
+        "MONSTER_BOSSDATAID",
+        "MONSTER_NUM",
+        "GAMEFLAG",
+        "QUESTCOST"
+      ],
+      "function": null
+    },
+    {
+      "offset": "0x78",
+      "type": "int[]",
+      "name": "monster_zakoData_",
+      "display": "杂兵怪物ID列表",
+      "hidden": false,
+      "function": null,
+      "enum": {},
+      "index_labels": [],
+      "key_labels": {},
+      "bit_edit": false
+    },
+    {
+      "offset": "0x7C",
+      "type": "int",
+      "name": "value1_",
+      "display": "",
+      "hidden": false,
+      "index_labels": [],
+      "function": null
+    }
+  ]
+}
